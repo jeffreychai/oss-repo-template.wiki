@@ -8,13 +8,19 @@ For our project, we decided to use React on the frontend. This is because my tea
 This week is Spring Break. I want to do the React tutorial: https://reactjs.org/tutorial/tutorial.html
 
 ## Week of 3/14
+I cloned our repository locally. I looked into how to create a homepage for our product. In this homepage, I would include logos and links. If this does not work out, I would use Github Pages.
 
 ## Week of 3/21
+I thought about how a potential data model could look like. I have experience in Postgres, so that might work better. When making design decisions, I noticed that it is important to build our project in a way that the future developers can understand.
 
 ## Week of 3/28
+I struggled a lot this week since npm install and npm start. I was getting errors that said npm cannot be run. I also needed to update node.js to version 16 compared to the version 10 that I had before. These tasks took a significant amount of time (longer than I expected).
 
 ## Week of 4/4
+I started looking into how to configure the MySql database for the backend. This will allow information to be stored like logins and saving room concepts. I looked into this resource: https://sparxsystems.com/enterprise_architect_user_guide/14.0/model_repository/upsizingtomysql.html
 
 ## Week of 4/11
+I completed reviews of pull requests that my fellow project members were trying to merge into main. Additionally, I created a form that would allow external viewers to comment on suggestions.
 
 ## Week of 4/18
+This is the week of our presentation. I added my final touches to the slide deck that includes our accomplishments for the entire semester. Moreover, I tried to automate testing with Github actions for node.js. I also helped test the product on localhost to check if the functionality is as expected.
