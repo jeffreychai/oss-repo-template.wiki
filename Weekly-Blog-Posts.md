@@ -24,3 +24,6 @@ I completed reviews of pull requests that my fellow project members were trying 
 
 ## Week of 4/18
 This is the week of our presentation. I added my final touches to the slide deck that includes our accomplishments for the entire semester. Moreover, I tried to automate testing with Github actions for node.js. I also helped test the product on localhost to check if the functionality is as expected.
+
+## Week of 4/25
+I set up a Github workflow to test the product under Github. I also added PDFs of all the floor plans into the repository for the future in case we decide use that information for the future. I also added a lot of documentation that future developers can work off of.
